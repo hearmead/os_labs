@@ -1,6 +1,5 @@
 #ifndef IPC3_H
 #define IPC3_H
-#define _POSIX_C_SOURCE 200809L
 #include <errno.h>
 #include <fcntl.h>
 #include <semaphore.h>
