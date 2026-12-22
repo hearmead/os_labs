@@ -1,4 +1,3 @@
-child2.c
 #define _GNU_SOURCE
 #include <errno.h>
 #include <unistd.h>
